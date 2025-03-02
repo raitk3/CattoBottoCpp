@@ -1,0 +1,6 @@
+[submodule "CattoBottoCpp/lib/DPP"]
+	path = CattoBottoCpp/lib/DPP
+	url = https://github.com/brainboxdotcc/DPP.git
+[submodule "CattoBottoCpp/lib/spdlog"]
+	path = CattoBottoCpp/lib/spdlog
+	url = https://github.com/gabime/spdlog.git
