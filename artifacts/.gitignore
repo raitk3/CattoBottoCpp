@@ -1,0 +1,3 @@
+# Keep artifacts/ in git; ignore build outputs and secrets.
+*
+!.gitignore

@@ -1,6 +1,20 @@
-build
-out
-token.txt
-main.exe
+build/
+out/
 
-.vscode
+# Bot token (any location)
+guild_id.txt
+token.txt
+artifacts/token.txt
+artifacts/guild_id.txt
+
+# Build outputs in artifacts/
+artifacts/*.exe
+artifacts/*.dll
+artifacts/*.pdb
+artifacts/*.lib
+artifacts/*.exp
+
+.vscode/
+.idea/
+.vs/
+libs/
